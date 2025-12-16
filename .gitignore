@@ -1,0 +1,8 @@
+# Secrets - NEVER remove this line
+.env
+
+# Python & System junk
+__pycache__/
+*.pyc
+venv/
+.DS_Store
